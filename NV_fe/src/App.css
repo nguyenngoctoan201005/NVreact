@@ -1,0 +1,6 @@
+.app-container{
+    display: flex;
+    margin: 0;
+    width: 100vw;  /* 100% chiều rộng của viewport (màn hình) */
+    height: 100vh; /* 100% chiều cao của viewport */
+}
