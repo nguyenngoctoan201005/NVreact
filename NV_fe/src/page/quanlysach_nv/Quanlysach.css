@@ -38,14 +38,14 @@ main{
     background-color: #f1f0f0;
 }
 
-th{
+.qls_th{
     text-align: center;
-    padding: 10px;
+    padding: 8px;
     font-size: 18px;
     color: #111827;
 }
 
-td{
+.qls_td{
     text-align: center;
     padding: 20px;
     font-size: 16px;

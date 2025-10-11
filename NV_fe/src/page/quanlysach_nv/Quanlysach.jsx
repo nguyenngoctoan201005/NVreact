@@ -12,74 +12,74 @@ export function Quanlysach() {
 
                     <table width="1150px" height="50px">
                         <tr className="nv_trangqls_noidung_thongtinsach">
-                            <th style={{width: '70px' }}>Mã sách</th>
-                            <th style={{width: '280px' }}>Tên sách</th>
-                            <th>Tác giả</th>
-                            <th>Thể loại</th>
-                            <th>Giá bán</th>
-                            <th style={{width: '50px '}}>Tồn kho</th>
-                            <th>Thao tác</th>
+                            <th style={{width: '70px' }} className='qls_th'>Mã sách</th>
+                            <th style={{width: '280px' }} className='qls_th'>Tên sách</th>
+                            <th className='qls_th'>Tác giả</th>
+                            <th className='qls_th'>Thể loại</th>
+                            <th className='qls_th'>Giá bán</th>
+                            <th style={{width: '50px '}} className='qls_th'>Tồn kho</th>
+                            <th className='qls_th'>Thao tác</th>
 
                         </tr>
 
                         <tr>
-                            <td>S001</td>
-                            <td>Nhà giả kim</td>
-                            <td>Paulo Coelho</td>
-                            <td>Văn học</td>
-                            <td>120,000 VND</td>
-                            <td>50</td>
-                            <td><button className="nv_trangqls_noidung_button">Chỉnh sửa</button></td>
+                            <td className='qls_td'>S001</td>
+                            <td className='qls_td'>Nhà giả kim</td>
+                            <td className='qls_td'>Paulo Coelho</td>
+                            <td className='qls_td'>Văn học</td>
+                            <td className='qls_td'>120,000 VND</td>
+                            <td className='qls_td'>50</td>
+                            <Link to ={'/chinhsuasach'}><td className='qls_td'><button className="nv_trangqls_noidung_button">Chỉnh sửa</button></td></Link>
                         </tr>
 
                         <tr>
-                            <td>S001</td>
-                            <td>Nhà giả kim</td>
-                            <td>Paulo Coelho</td>
-                            <td>Văn học</td>
-                            <td>120,000 VND</td>
-                            <td>50</td>
-                            <td><button className="nv_trangqls_noidung_button">Chỉnh sửa</button></td>
+                            <td className='qls_td'>S001</td>
+                            <td className='qls_td'>Nhà giả kim</td>
+                            <td className='qls_td'>Paulo Coelho</td>
+                            <td className='qls_td'>Văn học</td>
+                            <td className='qls_td'>120,000 VND</td>
+                            <td className='qls_td'>50</td>
+                            <Link to ={'/chinhsuasach'}><td className='qls_td'><button className="nv_trangqls_noidung_button">Chỉnh sửa</button></td></Link>
                         </tr>
 
                         <tr>
-                            <td>S001</td>
-                            <td>Nhà giả kim</td>
-                            <td>Paulo Coelho</td>
-                            <td>Văn học</td>
-                            <td>120,000 VND</td>
-                            <td>50</td>
-                            <td><button className="nv_trangqls_noidung_button">Chỉnh sửa</button></td>
+                            <td className='qls_td'>S001</td>
+                            <td className='qls_td'>Nhà giả kim</td>
+                            <td className='qls_td'>Paulo Coelho</td>
+                            <td className='qls_td'>Văn học</td>
+                            <td className='qls_td'>120,000 VND</td>
+                            <td className='qls_td'>50</td>
+                            <Link to ={'/chinhsuasach'}><td className='qls_td'><button className="nv_trangqls_noidung_button">Chỉnh sửa</button></td></Link>
                         </tr>
 
                         <tr>
-                            <td>S001</td>
-                            <td>Nhà giả kim</td>
-                            <td>Paulo Coelho</td>
-                            <td>Văn học</td>
-                            <td>120,000 VND</td>
-                            <td>50</td>
-                            <td><button className="nv_trangqls_noidung_button">Chỉnh sửa</button></td>
+                            <td className='qls_td'>S001</td>
+                            <td className='qls_td'>Nhà giả kim</td>
+                            <td className='qls_td'>Paulo Coelho</td>
+                            <td className='qls_td'>Văn học</td>
+                            <td className='qls_td'>120,000 VND</td>
+                            <td className='qls_td'>50</td>
+                           <Link to ={'/chinhsuasach'}><td className='qls_td'><button className="nv_trangqls_noidung_button">Chỉnh sửa</button></td></Link>
                         </tr>
 
                         <tr>
-                            <td>S001</td>
-                            <td>Nhà giả kim</td>
-                            <td>Paulo Coelho</td>
-                            <td>Văn học</td>
-                            <td>120,000 VND</td>
-                            <td>50</td>
-                            <td><button className="nv_trangqls_noidung_button">Chỉnh sửa</button></td>
+                            <td className='qls_td'>S001</td>
+                            <td className='qls_td'>Nhà giả kim</td>
+                            <td className='qls_td'>Paulo Coelho</td>
+                            <td className='qls_td'>Văn học</td>
+                            <td className='qls_td'>120,000 VND</td>
+                            <td className='qls_td'>50</td>
+                            <Link to ={'/chinhsuasach'}><td className='qls_td'><button className="nv_trangqls_noidung_button">Chỉnh sửa</button></td></Link>
                         </tr>
 
                         <tr>
-                            <td>S001</td>
-                            <td>Nhà giả kim</td>
-                            <td>Paulo Coelho</td>
-                            <td>Văn học</td>
-                            <td>120,000 VND</td>
-                            <td>50</td>
-                            <td><button className="nv_trangqls_noidung_button">Chỉnh sửa</button></td>
+                            <td className='qls_td'>S001</td>
+                            <td className='qls_td'>Nhà giả kim</td>
+                            <td className='qls_td'>Paulo Coelho</td>
+                            <td className='qls_td'>Văn học</td>
+                            <td className='qls_td'>120,000 VND</td>
+                            <td className='qls_td'>50</td>
+                            <Link to ={'/chinhsuasach'}><td className='qls_td'><button className="nv_trangqls_noidung_button">Chỉnh sửa</button></td></Link> 
                         </tr>
                     </table>
                 </div>

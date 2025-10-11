@@ -41,10 +41,10 @@ export function Chitietdonhang(){
             <div className="nv_trangctdh_caco_tieude">Sản phẩm đã chọn mua</div>
             <table style={{marginLeft: '40px'}}>
                 <tr>
-                    <th style={{width: '500px'}} >Sản phẩm</th>
-                    <th style={{width: '100px'}} >Đơn giá</th>
-                    <th style={{width: '100px'}} >Số lượng</th>
-                    <th style={{width: '200px'}} >Thành tiền</th>
+                    <th className='ctdh_th' style={{width: '500px'}} >Sản phẩm</th>
+                    <th className='ctdh_th' style={{width: '100px'}} >Đơn giá</th>
+                    <th className='ctdh_th' style={{width: '100px'}} >Số lượng</th>
+                    <th className='ctdh_th' style={{width: '200px'}} >Thành tiền</th>
                 </tr>
                 <tr>
                     <td className="nv_trangctdh_caco_sach">
