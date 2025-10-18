@@ -1,10 +1,13 @@
 import './Chinhsuasach.css'
-
+import { Nav } from '../../../nav/NV_Nav'
 export function Chinhsuasach() {
     return (
-        <main>
-            <div className="nv_trangcssach_tieude">Chỉnh sửa thông tin sách</div>
-            <hr style={{border: '1px solid rgb(210, 206, 206)', width: '1200px', marginLeft: '25px' ,marginTop: '25px'}} />
+
+        <>
+            <Nav />
+            <main>
+                <div className="nv_trangcssach_tieude">Chỉnh sửa thông tin sách</div>
+                <hr style={{ border: '1px solid rgb(210, 206, 206)', width: '1200px', marginLeft: '25px', marginTop: '25px' }} />
                 <div className="nv_trangcssach_noidung">
                     <div className="nv_trangcssach_noidung_tieude">Thông tin sách</div>
                     <div className="nv_trangcssach_noidung_thongtinsach">
@@ -102,6 +105,8 @@ export function Chinhsuasach() {
 
                     </div>
                 </div>
-        </main>
+            </main>
+        </>
+
     )
 }

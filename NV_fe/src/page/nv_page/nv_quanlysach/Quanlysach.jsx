@@ -1,10 +1,12 @@
 import './Quanlysach.css'
-
+import { Nav } from '../../../nav/NV_Nav'
 export function Quanlysach() {
     return (
-        <main>
-            <div className="nv_trangqls_tieude">Quản lý sách </div>
-            <hr style={{border: '1px solid rgb(210, 206, 206)' , width: '1200px' , marginLeft: '25px' ,marginTop: '25px'}} />
+        <>
+            <Nav />
+            <main>
+                <div className="nv_trangqls_tieude">Quản lý sách </div>
+                <hr style={{ border: '1px solid rgb(210, 206, 206)', width: '1150px', marginLeft: '25px', marginTop: '25px' }} />
 
 
                 <div className="nv_trangqls_noidung">
@@ -12,12 +14,12 @@ export function Quanlysach() {
 
                     <table width="1150px" height="50px">
                         <tr className="nv_trangqls_noidung_thongtinsach">
-                            <th style={{width: '70px' }} className='qls_th'>Mã sách</th>
-                            <th style={{width: '280px' }} className='qls_th'>Tên sách</th>
+                            <th style={{ width: '70px' }} className='qls_th'>Mã sách</th>
+                            <th style={{ width: '280px' }} className='qls_th'>Tên sách</th>
                             <th className='qls_th'>Tác giả</th>
                             <th className='qls_th'>Thể loại</th>
                             <th className='qls_th'>Giá bán</th>
-                            <th style={{width: '50px '}} className='qls_th'>Tồn kho</th>
+                            <th style={{ width: '50px ' }} className='qls_th'>Tồn kho</th>
                             <th className='qls_th'>Thao tác</th>
 
                         </tr>
@@ -29,7 +31,7 @@ export function Quanlysach() {
                             <td className='qls_td'>Văn học</td>
                             <td className='qls_td'>120,000 VND</td>
                             <td className='qls_td'>50</td>
-                            <Link to ={'/chinhsuasach'}><td className='qls_td'><button className="nv_trangqls_noidung_button">Chỉnh sửa</button></td></Link>
+                            <td className='qls_td'><button className="nv_trangqls_noidung_button">Chỉnh sửa</button></td>
                         </tr>
 
                         <tr>
@@ -39,7 +41,7 @@ export function Quanlysach() {
                             <td className='qls_td'>Văn học</td>
                             <td className='qls_td'>120,000 VND</td>
                             <td className='qls_td'>50</td>
-                            <Link to ={'/chinhsuasach'}><td className='qls_td'><button className="nv_trangqls_noidung_button">Chỉnh sửa</button></td></Link>
+                            <td className='qls_td'><button className="nv_trangqls_noidung_button">Chỉnh sửa</button></td>
                         </tr>
 
                         <tr>
@@ -49,7 +51,7 @@ export function Quanlysach() {
                             <td className='qls_td'>Văn học</td>
                             <td className='qls_td'>120,000 VND</td>
                             <td className='qls_td'>50</td>
-                            <Link to ={'/chinhsuasach'}><td className='qls_td'><button className="nv_trangqls_noidung_button">Chỉnh sửa</button></td></Link>
+                            <td className='qls_td'><button className="nv_trangqls_noidung_button">Chỉnh sửa</button></td>
                         </tr>
 
                         <tr>
@@ -59,7 +61,7 @@ export function Quanlysach() {
                             <td className='qls_td'>Văn học</td>
                             <td className='qls_td'>120,000 VND</td>
                             <td className='qls_td'>50</td>
-                           <Link to ={'/chinhsuasach'}><td className='qls_td'><button className="nv_trangqls_noidung_button">Chỉnh sửa</button></td></Link>
+                            <td className='qls_td'><button className="nv_trangqls_noidung_button">Chỉnh sửa</button></td>
                         </tr>
 
                         <tr>
@@ -69,7 +71,7 @@ export function Quanlysach() {
                             <td className='qls_td'>Văn học</td>
                             <td className='qls_td'>120,000 VND</td>
                             <td className='qls_td'>50</td>
-                            <Link to ={'/chinhsuasach'}><td className='qls_td'><button className="nv_trangqls_noidung_button">Chỉnh sửa</button></td></Link>
+                            <td className='qls_td'><button className="nv_trangqls_noidung_button">Chỉnh sửa</button></td>
                         </tr>
 
                         <tr>
@@ -79,12 +81,13 @@ export function Quanlysach() {
                             <td className='qls_td'>Văn học</td>
                             <td className='qls_td'>120,000 VND</td>
                             <td className='qls_td'>50</td>
-                            <Link to ={'/chinhsuasach'}><td className='qls_td'><button className="nv_trangqls_noidung_button">Chỉnh sửa</button></td></Link> 
+                            <td className='qls_td'><button className="nv_trangqls_noidung_button">Chỉnh sửa</button></td>
                         </tr>
                     </table>
                 </div>
 
-        </main>
+            </main>
+        </>
     )
 
 }

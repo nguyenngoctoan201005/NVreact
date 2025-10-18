@@ -1,12 +1,14 @@
 import './Huyvatrahang.css'
-
+import { Nav } from '../../../nav/NV_Nav'
 export function Huyvatrahang() {
     return (
-        <main>
-            <div className="nv_tranghuyvatra_tieude">Hủy/Yêu cầu trả hàng</div>
-            <hr style={{border: '1px solid rgb(210, 206, 206)', width: '1150px', marginLeft: '25px', marginTop: '25px'}} />
+        <>
+            <Nav />
+            <main>
+                <div className="nv_tranghuyvatra_tieude">Hủy/Yêu cầu trả hàng</div>
+                <hr style={{ border: '1px solid rgb(210, 206, 206)', width: '1150px', marginLeft: '25px', marginTop: '25px' }} />
                 <div>
-                    <table width="1150px" height="50px" style={{marginTop: '50px'}}>
+                    <table width="1150px" height="50px" style={{ marginTop: '50px' }}>
                         <tr>
                             <th>Mã đơn hàng</th>
                             <th>Khách hàng</th>
@@ -97,6 +99,8 @@ export function Huyvatrahang() {
                         </tr>
                     </table>
                 </div>
-        </main>
+            </main>
+        </>
+
     )
 }
