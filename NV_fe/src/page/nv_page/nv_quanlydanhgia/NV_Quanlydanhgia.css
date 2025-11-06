@@ -177,7 +177,7 @@ table {
     margin-top: 20px;
 }
 
-th {
+.nv_qldg_th {
     background-color: #eaedef;
     color: #111827;
     font-weight: 600;
@@ -186,7 +186,7 @@ th {
     text-align: center;
 }
 
-td {
+.nv_qldg_td {
     padding: 20px 15px;
     border-bottom: 1px solid #e5e7eb;
     font-size: 16px;
@@ -194,7 +194,7 @@ td {
     text-align: center;
 }
 
-tr:hover {
+.nv_qldg_tr:hover {
     background-color: #eef0f3;
     cursor: pointer;
 }

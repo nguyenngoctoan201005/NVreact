@@ -1,11 +1,11 @@
-import './Chinhsuasach.css'
-import { Nav } from '../../../nav/NV_Nav'
-export function Chinhsuasach() {
+import './NV_Chinhsuasach.css'
+import { NV_Nav } from '../../../nav/NV_Nav'
+export function NV_Chinhsuasach() {
     return (
 
         <>
-            <Nav />
-            <main>
+            <NV_Nav />
+            <main className='nv_trangcssach_main'>
                 <div className="nv_trangcssach_tieude">Chỉnh sửa thông tin sách</div>
                 <hr style={{ border: '1px solid rgb(210, 206, 206)', width: '1200px', marginLeft: '25px', marginTop: '25px' }} />
                 <div className="nv_trangcssach_noidung">
@@ -50,13 +50,22 @@ export function Chinhsuasach() {
                                 name="description" rows="4" cols="80"></textarea> </div>
                         </div>
 
+                        <div className="nv_trangcssach_noidung_thongtinsach_thuoctinh">
+                            <div className="nv_trangcssach_noidung_thongtinsach_nhan">Chọn hình ảnh*</div>
+                            <input type="file" class="file-input" />
+
+                        </div>
+
                         <div className="nv_trangcssach_noidung_tieudemtct">Mô tả chi tiết :</div>
 
                         <div className="nv_trangcssach_noidung_thongtinsach_thuoctinh2">
                             <div className="nv_trangcssach_noidung_thongtinsach_thuoctinh">
                                 <div className="nv_trangcssach_noidung_thongtinsach_nhan">Tác giả*</div>
-                                <div className="dong5 nv_trangcssach_noidung_thongtinsach_tgip"><input type="text"
-                                    placeholder="Nhập tác giả" />
+                                <div className="dong5 nv_trangcssach_noidung_thongtinsach_tgip">
+                                    <select name="" id="">
+                                        <option value="">Nguyễn Văn A</option>
+                                        <option value="">Nguyễn Văn B</option>
+                                    </select>
                                 </div>
                             </div>
 
@@ -70,8 +79,12 @@ export function Chinhsuasach() {
                         <div className="nv_trangcssach_noidung_thongtinsach_thuoctinh2">
                             <div className="nv_trangcssach_noidung_thongtinsach_thuoctinh">
                                 <div className="nv_trangcssach_noidung_thongtinsach_nhan">Nhà xuất bản*</div>
-                                <div className="nv_trangcssach_noidung_thongtinsach_nxbip"><input type="text"
-                                    placeholder="Nhập nhà xuất bản" /></div>
+                                <div className="nv_trangcssach_noidung_thongtinsach_nxbip">
+                                    <select name="" id="">
+                                        <option value="">NXB Tiếng Việt</option>
+                                        <option value="">NXB Hà Nội</option>
+                                    </select>
+                                </div>
                             </div>
 
                             <div className="nv_trangcssach_noidung_thongtinsach_thuoctinh">

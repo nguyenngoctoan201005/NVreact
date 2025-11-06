@@ -1,10 +1,10 @@
-import './Chitietdonhang.css'
-import { Nav } from '../../../nav/NV_Nav'
-export function Chitietdonhang() {
+import './NV_Chitietdonhang.css'
+import { NV_Nav } from '../../../nav/NV_Nav'
+export function NV_Chitietdonhang() {
     return (
 
         <>
-            <Nav />
+            <NV_Nav />
             <main>
                 <div className="nv_trangctdh_tieude">Chi tiết đơn hàng</div>
                 <hr style={{ border: '1px solid rgb(210, 206, 206)', width: '1150px', marginLeft: '25px', marginTop: '25px' }} />
@@ -20,7 +20,6 @@ export function Chitietdonhang() {
                             <option value="cxn">Chờ xác nhận</option>
                             <option value="cxn">Chờ giao hàng</option>
                             <option value="cxn">Đang giao hàng</option>
-                            <option value="cxn">Giao hàng thành công</option>
                         </select>
                         <button className="nv_trangctdh_caco_button">Cập nhật</button>
                     </div>
@@ -50,7 +49,7 @@ export function Chitietdonhang() {
                             <th className='ctdh_th ctdh_th4' >Thành tiền</th>
                         </tr>
                         <tr>
-                            <td className="nv_trangctdh_caco_sach">
+                            <td className="ctdh_td nv_trangctdh_caco_sach">
                                 <div className="nv_trangctdh_caco_sach_anh">
                                     <img src="../../img/sachtes.png" alt="" />
                                 </div>
@@ -58,13 +57,13 @@ export function Chitietdonhang() {
                                     <div className="tensach">Tên sách .................</div>
                                 </div>
                             </td>
-                            <td className="nv_trangctdh_caco_sach_gia">50.000đ</td>
-                            <td className="nv_trangctdh_caco_sach_sl">2</td>
-                            <td className="nv_trangctdh_caco_sach_ttien">100.000đ</td>
+                            <td className="ctdh_td nv_trangctdh_caco_sach_gia">50.000đ</td>
+                            <td className="ctdh_td nv_trangctdh_caco_sach_sl">2</td>
+                            <td className="ctdh_td nv_trangctdh_caco_sach_ttien">100.000đ</td>
                         </tr>
 
                         <tr>
-                            <td className="nv_trangctdh_caco_sach">
+                            <td className="ctdh_td nv_trangctdh_caco_sach">
                                 <div className="nv_trangctdh_caco_sach_anh">
                                     <img src="../../img/sachtes.png" alt="" />
                                 </div>
@@ -72,9 +71,9 @@ export function Chitietdonhang() {
                                     <div>Tên sách .................</div>
                                 </div>
                             </td>
-                            <td className="nv_trangctdh_caco_sach_gia">50.000đ</td>
-                            <td className="nv_trangctdh_caco_sach_sl">2</td>
-                            <td className="nv_trangctdh_caco_sach_ttien">100.000đ</td>
+                            <td className="ctdh_td nv_trangctdh_caco_sach_gia">50.000đ</td>
+                            <td className="ctdh_td nv_trangctdh_caco_sach_sl">2</td>
+                            <td className="ctdh_td nv_trangctdh_caco_sach_ttien">100.000đ</td>
                         </tr>
 
 

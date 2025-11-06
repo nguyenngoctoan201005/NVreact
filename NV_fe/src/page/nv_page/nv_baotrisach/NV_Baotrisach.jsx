@@ -1,9 +1,9 @@
-import './Quanlysach.css'
-import { Nav } from '../../../nav/NV_Nav'
-export function Quanlysach() {
+import './NV_Baotrisach.css'
+import { NV_Nav } from '../../../nav/NV_Nav'
+export function NV_Baotrisach() {
     return (
         <>
-            <Nav />
+            <NV_Nav />
             <main>
                 <div className="nv_trangqls_tieude">Quản lý sách </div>
                 <hr style={{ border: '1px solid rgb(210, 206, 206)', width: '1150px', marginLeft: '25px', marginTop: '25px' }} />

@@ -1,8 +1,8 @@
 import './NV_Nav.css'
 import { Link } from 'react-router-dom'
-export function Nav() {
+export function NV_Nav() {
     return (
-        <nav>
+        <nav className='nv_nav'>
             <div className="nav_tieude">Nhân viên</div>
             <hr style={{ border: '1px solid rgb(210, 206, 206)', width: '80%', marginLeft: '10%' }} />
 
@@ -18,7 +18,7 @@ export function Nav() {
                             </g>
                         </svg>
                     </div>
-                    <div><Link to={"/"}>Bảng điều khiển</Link></div>
+                    <div><Link to={"/bangdieukhien"}>Bảng điều khiển</Link></div>
                 </div>
                 <div className='nav_chucnang_thongbao'>
                     9
@@ -77,7 +77,7 @@ export function Nav() {
                         </svg>
                     </div>
                     <div>
-                        <Link to="/quanlysach">Quản lý sách</Link>
+                        <Link to="/baotrisach">Bảo trì sách</Link>
                     </div>
                 </div>
                 <div className='nav_chucnang_thongbao'>

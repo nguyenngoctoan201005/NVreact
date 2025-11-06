@@ -107,21 +107,21 @@ a {
     margin: 20px;
 }
 
-table {
+.nv_huyvatrahang_table {
     border-collapse: collapse;
     background-color: white;
-    margin-left: 30px;
+    margin-left: 65px;
     border-radius: 20px;
 }
 
-th {
+.nv_huyvatrahang_th {
     background-color: rgb(241, 240, 240);
     color: #111827;
     font-size: 18px;
     padding: 15px 0;
 }
 
-td {
+.nv_huyvatrahang_td {
     text-align: center;
     font-size: 16px;
     color: #4e5765;

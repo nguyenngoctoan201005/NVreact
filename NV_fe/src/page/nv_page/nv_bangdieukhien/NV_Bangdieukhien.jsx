@@ -1,10 +1,10 @@
-import './Bangdieukhien.css'
-import { Nav } from '../../../nav/NV_Nav'
+import './NV_Bangdieukhien.css'
+import { NV_Nav } from '../../../nav/NV_Nav'
 
-export function Bangdieukhien() {
+export function NV_Bangdieukhien() {
     return (
         <>
-            <Nav />
+            <NV_Nav />
             <main>
                 <div className="nv_trangbdk_tieude">Bảng điều khiển</div>
                 <hr style={{ border: '1px solid rgb(210, 206, 206)', width: '1200px', marginLeft: '25px', marginTop: '25px' }} />
@@ -210,6 +210,9 @@ export function Bangdieukhien() {
                                     <div className='nv_trangbdk_noidung_tang4_lf_noidung_caco_dulieu2'>Số sao : 5 sao</div>
                                     <div className='nv_trangbdk_noidung_tang4_lf_noidung_caco_dulieu2'>Khách hàng : Nguyễn Thị A</div>
                                 </div>
+                                <div className='nv_trangbdk_noidung_tang4_lf_noidung_caco_ft'>
+                                    Xem tất cả
+                                </div>
                             </div>
                         </div>
 
@@ -235,6 +238,9 @@ export function Bangdieukhien() {
                                     <div className='nv_trangbdk_noidung_tang4_rg_noidung_caco_dulieu1'>Mã sách : DH001</div>
                                     <div className='nv_trangbdk_noidung_tang4_rg_noidung_caco_dulieu2'>Thể loại : Văn học</div>
                                     <div className='nv_trangbdk_noidung_tang4_rg_noidung_caco_dulieu2'>Số lượng : 50</div>
+                                </div>
+                                <div className='nv_trangbdk_noidung_tang4_lf_noidung_caco_ft'>
+                                    Xem tất cả
                                 </div>
                             </div>
                         </div>
