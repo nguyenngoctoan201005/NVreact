@@ -1,17 +1,16 @@
 
 .qtv_trangthemmoi_tieude {
-    font-size: 30px;
+    font-size: 32px;
     font-weight: bold;
-    padding: 22px 10px;
+    padding: 20px;
     color: #111827;
+    margin-left: 20px;
     background-color: white;
-    position: fixed;
-    width: calc(100% - 280px);
-    top: 0;
-    left: 298px;
-    z-index: 1000;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    border-radius: 15px;
+    width: 1165px;
     box-sizing: border-box;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    margin-top: 30px;
 }
 
 .qtv_trangthemmoi_main {
@@ -20,6 +19,9 @@
     height: 100vh;
     border-radius: 0 10px 10px 0;
     overflow-y: auto;
+    width: calc(100vw - 300px);
+    box-sizing: border-box;
+    margin-left: 300px;
 }
 
 .qtv_trangthemmoi_noidung {
@@ -27,7 +29,7 @@
     background-color: white;
     border-radius: 15px;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-    margin-top: 100px;
+    margin-top: 20px;
 }
 
 .qtv_trangthemmoi_noidung_tieude {

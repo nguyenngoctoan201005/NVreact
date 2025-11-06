@@ -12,6 +12,7 @@
     height: 100vh;
     border-radius: 0 10px 10px 0;
     overflow-y: auto;
+    margin-left: 280px;
 }
 
 .nv_trangcssach_noidung {

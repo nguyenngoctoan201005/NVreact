@@ -3,6 +3,8 @@
     background-color: white;
     border: 1px solid gainsboro;
     box-shadow: 0 6px 25px rgba(0, 0, 0, 0.05);
+    position: fixed;
+    height: 100vh;
 }
 
 .qtv_nav_tieude_text{
@@ -47,5 +49,14 @@
     margin-right: 15px;
     margin-top: 3px;
     margin-left: 25px;
+}
+
+.qtv_nav_chucnang_icon_logout{
+    margin-top: 100px;
+    color: red;
+}
+
+.qtv_nav_chucnang_icon_logout svg{
+    fill: red;
 }
 

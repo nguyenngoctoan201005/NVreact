@@ -4,7 +4,7 @@ export function NV_Quanlydonhang() {
     return (
         <>  
             <NV_Nav />
-            <main>
+            <main className="nv_trangqldh_main">
                 <div className="nv_trangqldh_tieude">Quản lý đơn hàng</div>
                 <hr style={{ border: '1px solid rgb(210, 206, 206)', width: '1150px', marginLeft: '25px', marginTop: '25px' }} />
                 <div>

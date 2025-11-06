@@ -5,7 +5,7 @@ export function NV_Chitietdonhang() {
 
         <>
             <NV_Nav />
-            <main>
+            <main className='nv_trangctdh_main'>
                 <div className="nv_trangctdh_tieude">Chi tiết đơn hàng</div>
                 <hr style={{ border: '1px solid rgb(210, 206, 206)', width: '1150px', marginLeft: '25px', marginTop: '25px' }} />
 

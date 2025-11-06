@@ -39,7 +39,7 @@ export function QTV_Bangdieukhien() {
                                 <div className='bdkcaco_dltop_tieude qtv_trangbdk_noidung_othu1_dltop_tieude'>Top 5 sách bán chạy nhất :</div>
                                 <div className='bdkcaco_dltop_dl qtv_trangbdk_noidung_othu1_dltop_dl'>
                                     <div className='bdkcaco_dltop_dl_giatri qtv_trangbdk_noidung_othu1_dltop_dl_giatri toro_bgr1'>
-                                        <div className='bdkcaco_dltop_dl_giatri1 qtv_trangbdk_noidung_othu1_dltop_dl_giatri1'>1.Đắc nhân tâm</div>
+                                        <div className='bdkcaco_dltop_dl_giatri1 qtv_trangbdk_noidung_othu1_dltop_dl_giatri1 toro_ten1'>1.Đắc nhân tâm</div>
                                         <div className='bdkcaco_dltop_dl_giatri2 qtv_trangbdk_noidung_othu1_dltop_dl_giatri2 toro_sl1'>1200</div>
                                     </div>
 

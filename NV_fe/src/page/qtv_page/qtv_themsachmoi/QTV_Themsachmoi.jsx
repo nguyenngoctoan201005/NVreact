@@ -5,8 +5,9 @@ export function QTV_Themsachmoi() {
     return (
         <>
             <QTV_Nav />
-            <div className="qtv_trangthemmoi_tieude">Thêm sách mới</div>
+            
             <main className='qtv_trangthemmoi_main'>
+                <div className="qtv_trangthemmoi_tieude">Thêm sách mới</div>
                 <div className="qtv_trangthemmoi_noidung">
                     <div className="qtv_trangthemmoi_noidung_tieude">Thông tin sách</div>
                     <div className="qtv_trangthemmoi_noidung_thongtinsach">

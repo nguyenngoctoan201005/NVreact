@@ -1,14 +1,23 @@
+.qtv_trangqls_main{
+    margin-left: 300px;
+    width: calc(100% - 300px);
+
+}
+
 
 .qtv_trangqls_header {
     background-color: #fff;
     padding: 20px;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-    width: 100%;
+    width: 1140px;
     display: flex;
-    position: fixed;
+    border-radius: 15px;
     justify-content: space-between;
     align-items: center;
     box-sizing: border-box; /* Thêm dòng này để đảm bảo padding không làm tăng kích thước tổng thể */
+    margin-left: 45px;
+    margin-bottom: 20px;
+    margin-top: 20px;
 }
 
 .qtv_trangqls_header_btn{
@@ -18,8 +27,6 @@
     border-radius: 10px;
     cursor: pointer;
     font-weight: 700;
-    position: fixed;
-    right:20px ;
 }
 
 /* Thêm style cho tiêu đề để tránh tràn */
@@ -36,7 +43,6 @@
     width: 1100px;
     background-color: white;
     padding: 0 20px 20px 20px;
-    margin-top: 120px;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
     border-radius: 20px;
     overflow-x: auto;

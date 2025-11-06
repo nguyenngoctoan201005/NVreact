@@ -5,6 +5,7 @@
     height: 100vh;
     background-color: #374151;
     border-radius: 10 0 0 10px;
+    position: fixed;
 }
 .nav_tieude{
     width: 100%;

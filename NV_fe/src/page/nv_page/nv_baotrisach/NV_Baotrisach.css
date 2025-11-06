@@ -1,52 +1,52 @@
-/* 
 
-.nv_trangqls_tieude{
+.nv_trangbts_tieude{
     font-size: 40px;
     font-weight: bold;
     margin: 25px;
     color: #111827;
 }
 
-main{
+.nv_trangbts_main{
     background-color: #f3f4f6;
     width: calc(100% - 280px);
     height: 100vh;
     border-radius: 0 10px 10px 0;
-    overflow: auto;
+    overflow-y: auto;
+    margin-left: 280px;
 }
 
-.nv_trangqls_noidung{
+.nv_trangbts_noidung{
     margin: 20px;
     background-color: white;
     border-radius: 15px;
 }
 
-.nv_trangqls_noidung_tieude{
+.nv_trangbts_noidung_tieude{
     font-size: 30px;
     font-weight: bold;
     color: #111827;
     padding: 20px;
 }
 
-.nv_trangqls_noidung_thongtinsach{
+.nv_trangbts_noidung_thongtinsach{
     background-color: #f1f0f0;
 }
 
-.qls_th{
+.trangbts_th{
     text-align: center;
     padding: 8px;
     font-size: 18px;
     color: #111827;
 }
 
-.qls_td{
+.trangbts_td{
     text-align: center;
     padding: 20px;
     font-size: 16px;
     color: #4E5765;
 }
 
-.nv_trangqls_noidung_button{
+.nv_trangbts_noidung_button{
     background-color: #2563EB;
     color: white;
     border: none;
@@ -58,85 +58,12 @@ main{
     font-weight: 400;
 }
 
-.nv_trangqls_noidung_button:hover{
+.nv_trangbts_noidung_button:hover{
     background-color: #1D4ED8;
 }
 
 table{
     width: 95%;
     margin-left: 30px;
-} */
+} 
 
-/* === BỐ CỤC CHUNG === */
-main {
-    background-color: #f3f4f6;
-    width: calc(100% - 280px);
-    height: 100vh;
-    border-radius: 0 10px 10px 0;
-    overflow: auto;
-}
-
-.nv_trangqls_tieude {
-    font-size: 40px;
-    font-weight: bold;
-    margin: 25px;
-    color: #111827;
-}
-
-/* === KHỐI NỘI DUNG & BẢNG BIỂU === */
-.nv_trangqls_noidung {
-    margin: 20px;
-    background-color: white;
-    border-radius: 15px;
-}
-
-.nv_trangqls_noidung_tieude {
-    font-size: 30px;
-    font-weight: bold;
-    color: #111827;
-    padding: 20px;
-}
-
-table {
-    width: 95%;
-    margin-left: 30px;
-}
-
-/* --- Tiêu đề và nội dung bảng --- */
-.qls_th,
-.qls_td {
-    text-align: center;
-}
-
-.qls_th {
-    padding: 8px;
-    font-size: 18px;
-    color: #111827;
-}
-
-.qls_td {
-    padding: 20px;
-    font-size: 16px;
-    color: #4E5765;
-}
-
-.nv_trangqls_noidung_thongtinsach {
-    background-color: #f1f0f0;
-}
-
-/* === NÚT BẤM (BUTTON) === */
-.nv_trangqls_noidung_button {
-    background-color: #2563EB;
-    color: white;
-    border: none;
-    border-radius: 10px;
-    padding: 10px 20px;
-    font-size: 15px;
-    cursor: pointer;
-    font-weight: 400; /* Giữ nguyên font-weight */
-    transition: background-color 0.2s ease; /* Thêm hiệu ứng chuyển động */
-}
-
-.nv_trangqls_noidung_button:hover {
-    background-color: #1D4ED8;
-}

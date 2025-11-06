@@ -4,7 +4,7 @@ export function NV_Thongke() {
     return (
         <>
             <NV_Nav />
-            <main>
+            <main className='nv_trangthongke_main'>
                 <div className="nv_trangthongke_tieude">Thống kê doanh thu</div>
                 <hr style={{ border: '1px solid rgb(210, 206, 206)', width: '1150px', marginLeft: '25px', marginTop: '25px' }} />
 
@@ -21,7 +21,7 @@ export function NV_Thongke() {
                         </div>
                     </div>
 
-                    <table>
+                    <table className='nv_tk_table'> 
                         <tr className='nv_tk_tr'>
                             <th className='nv_tk_th' style={{ width: '80px', borderRadius: '15px 0px 0px 15px' }}>Mã sách</th>
                             <th className='nv_tk_th' style={{ width: '650px' }}>Tên sách</th>

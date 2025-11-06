@@ -5,7 +5,7 @@ export function NV_Bangdieukhien() {
     return (
         <>
             <NV_Nav />
-            <main>
+            <main className='nv_trangbdk_main'>
                 <div className="nv_trangbdk_tieude">Bảng điều khiển</div>
                 <hr style={{ border: '1px solid rgb(210, 206, 206)', width: '1200px', marginLeft: '25px', marginTop: '25px' }} />
                 <div className="nv_trangbdk_noidung">

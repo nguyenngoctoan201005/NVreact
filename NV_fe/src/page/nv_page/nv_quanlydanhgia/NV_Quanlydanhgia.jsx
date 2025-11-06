@@ -4,13 +4,13 @@ export function NV_Quanlydanhgia() {
     return (
         <>
             <NV_Nav />
-            <main>
+            <main className='nv_trangdgbl_main'>
                 <div className="nv_trangdgbl_tieude">Quản lý đánh giá/bình luận</div>
                 <hr style={{ border: '1px solid rgb(210, 206, 206)', width: '1150px', marginLeft: '25px', marginTop: '25px' }} />
 
                 <div className="nv_trangdgbl_noidung">
                     <div className="nv_trangdgbl_noidung_tieude">Đánh giá bình luận từ khách hàng</div>
-                    <table width="1150px">
+                    <table width="1150px" className='nv_qldg_table'>
                         <tr className='nv_qldg_tr'>
                             <th className='nv_qldg_th' style={{ borderRadius: '10px 0 0 10px' }}>Tên khách hàng</th>
                             <th className='nv_qldg_th'>Tên sách</th>
