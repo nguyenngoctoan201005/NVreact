@@ -1,5 +1,5 @@
 import './QTV_Themsachmoi.css'
-import { QTV_Nav } from '../../../nav/QTV_Nav'
+import { QTV_Nav } from '../../../../nav/QTV_Nav'
 
 export function QTV_Themsachmoi() {
     return (

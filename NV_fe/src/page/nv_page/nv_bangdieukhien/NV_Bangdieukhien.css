@@ -6,7 +6,10 @@
     height: 100vh;
     border-radius: 0 10px 10px 0;
     margin-left: 280px;
+    overflow-y: auto;
 }
+
+
 
 .nv_trangbdk_tieude{
     font-size: 40px;

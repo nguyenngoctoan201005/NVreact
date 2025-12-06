@@ -159,7 +159,7 @@ export function QTV_Bangdieukhien() {
                                     TỒN KHO THẤP
                                 </div>
                                 <div className='bdkcaco_dlchinh_giatri qtv_trangbdk_noidung_othu3_dlchinh_giatri'>
-                                    Nhà Giả Kim : 20 cuốn
+                                    Nhà Giả Kim : 20 cuốn - KhoMB
                                 </div>
                             </div>
 

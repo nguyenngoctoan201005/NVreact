@@ -10,16 +10,16 @@ import { NV_Thongke } from './page/nv_page/nv_thongke/NV_Thongke.jsx'
 import { NV_Chinhsuasach } from './page/nv_page/nv_chinhsuasach/NV_Chinhsuasach.jsx'
 import { Routes, Route, Navigate } from 'react-router-dom'
 import { QTV_Bangdieukhien } from './page/qtv_page/qtv_bangdieukhien/QTV_Bangdieukhien.jsx'
-import { QTV_Quanlysach } from './page/qtv_page/qtv_quanlysach/QTV_Quanlysach.jsx'
-import { QTV_Themsachmoi } from './page/qtv_page/qtv_themsachmoi/QTV_Themsachmoi.jsx'
+import { QTV_Xemxoasach } from './page/qtv_page/qtv_quanlysach/qtv_xemxoasach/QTV_Xemxoasach.jsx'
 import { QTV_Quanlytheloai } from './page/qtv_page/qtv_quanlytheloai/QTV_Quanlytheloai.jsx'
-
-
-
+import {QTV_KhachHang} from './page/qtv_page/qtv_khachhang/QTV_KhachHang.jsx'
+import { QTV_Quanlynhanvien } from './page/qtv_page/qtv_quanlynhanvien/QTV_Quanlynhanvien.jsx'
+import { QTV_Quanlykhuyenmai } from './page/qtv_page/qtv_quanlykhuyenmai/QTV_Quanlykhuyenmai.jsx'
+import { QTV_Lichsuchinhsua } from './page/qtv_page/qtv_lichsuchinhsua/QTV_Lichsuchinhsua.jsx'
+import { QTV_Themsachmoi } from './page/qtv_page/qtv_quanlysach/qtv_themsachmoi/QTV_Themsachmoi.jsx'
 function App() {
 
   return (
-    // <div className="app-container">
       <Routes>
         <Route path="/bangdieukhien" element={<NV_Bangdieukhien />}></Route>
         <Route path="/quanlydonhang" element={<NV_Quanlydonhang />}></Route>
@@ -30,11 +30,14 @@ function App() {
         <Route path="/chinhsuasach" element={<NV_Chinhsuasach />}></Route>
         <Route path="/chitietdonhang" element={<NV_Chitietdonhang />}></Route>
         <Route path="/qtvbangdieukhien" element={<QTV_Bangdieukhien />}></Route>
-        <Route path="/qtvquanlysach" element={<QTV_Quanlysach />}></Route>
+        <Route path="/qtvquanlysach" element={<QTV_Xemxoasach />}></Route>
         <Route path="/qtvthemsachmoi" element={<QTV_Themsachmoi />}></Route>
+        <Route path="/qtvkhachhang" element={<QTV_KhachHang />}></Route>
+        <Route path="/qtvquanlynhanvien" element={<QTV_Quanlynhanvien />}></Route>
         <Route path="/qtvquanlytheloai" element={<QTV_Quanlytheloai />}></Route>
+        <Route path="/qtvquanlykhuyenmai" element={<QTV_Quanlykhuyenmai />}></Route>
+        <Route path="/qtvlichsuchinhsua" element={<QTV_Lichsuchinhsua />}></Route>
       </Routes>
-    // </div>
   )
 }
 

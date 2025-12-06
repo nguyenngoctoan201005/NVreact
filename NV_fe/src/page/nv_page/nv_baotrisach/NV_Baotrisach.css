@@ -34,7 +34,7 @@
 
 .trangbts_th{
     text-align: center;
-    padding: 8px;
+    padding: 5px;
     font-size: 18px;
     color: #111827;
 }
@@ -62,7 +62,7 @@
     background-color: #1D4ED8;
 }
 
-table{
+.nv_trangbts_noidung_table{
     width: 95%;
     margin-left: 30px;
 } 

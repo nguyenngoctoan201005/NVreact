@@ -12,7 +12,7 @@ export function NV_Baotrisach() {
                 <div className="nv_trangbts_noidung">
                     <div className="nv_trangbts_noidung_tieude">Thông tin sách</div>
 
-                    <table width="1150px" height="50px">
+                    <table className='nv_trangbts_noidung_table' width="1150px" height="50px">
                         <tr className="nv_trangbts_noidung_thongtinsach">
                             <th style={{ width: '70px' }} className='trangbts_th'>Mã sách</th>
                             <th style={{ width: '280px' }} className='trangbts_th'>Tên sách</th>

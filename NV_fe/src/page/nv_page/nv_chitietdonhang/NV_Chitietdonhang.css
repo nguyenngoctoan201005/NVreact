@@ -41,7 +41,7 @@
     margin-bottom: 15px;
     margin-left: 25px;
 }
-select{
+.nv_trangctdh_caco_cntt select{
     font-size: 20px;
     color: #111827;
     font-weight: 400;
@@ -49,14 +49,14 @@ select{
     margin-left: 15px;
 }
 
-select{
+.nv_trangctdh_caco_cntt select{
     width: 220px;
     height: 40px;
     border-radius: 10px;
     padding-left: 10px;
     cursor: pointer;
 }
-option{
+.nv_trangctdh_caco_cntt option{
     font-size: 18px;
     color: #111827;
     font-weight: 400;
@@ -155,7 +155,7 @@ option{
     color: #111827;
 }
 
-td{
+.ctdh_td{
     text-align: center;
     padding: 15px;
 }

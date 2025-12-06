@@ -21,27 +21,27 @@ export function NV_Quanlydonhang() {
                             <td className="nv_qldh_td nv_trangqldh_madh">DH001</td>
                             <td className="nv_qldh_td nv_trangqldh_kh">Nguyễn Văn A</td>
                             <td className="nv_qldh_td nv_trangqldh_ngaydat">10/10/2024</td>
-                            <td><div className="nv_qldh_td nv_trangqldh_trangthai">chờ xác nhận</div></td>
+                            <td className='nv_qldh_td'><div className="nv_trangqldh_trangthai">chờ xác nhận</div></td>
                             <td className="nv_qldh_td nv_trangqldh_tongtien">150.000đ</td>
-                            <td><button className="nv_qldh_td nv_trangqldh_button_xct">Xem chi tiết</button> <button className="nv_trangqldh_button_xn">Xác nhận</button></td>
+                            <td className='nv_qldh_td'><button className="nv_qldh_td nv_trangqldh_button_xct">Xem chi tiết</button> <button className="nv_trangqldh_button_xn">Xác nhận</button></td>
                         </tr>
 
                         <tr className='nv_qldh_tr'>
                             <td className="nv_qldh_td nv_trangqldh_madh">DH001</td>
                             <td className="nv_qldh_td nv_trangqldh_kh">Nguyễn Văn A</td>
                             <td className="nv_qldh_td nv_trangqldh_ngaydat">10/10/2024</td>
-                            <td><div className="nv_qldh_td nv_trangqldh_trangthai" style={{ backgroundColor: '#d1fae5', color: 'green' }}>đã giao hàng</div></td>
+                            <td className='nv_qldh_td'><div className="nv_trangqldh_trangthai" style={{ backgroundColor: '#d1fae5', color: 'green' }}>đã giao hàng</div></td>
                             <td className="nv_qldh_td nv_trangqldh_tongtien">150.000đ</td>
-                            <td><button className="nv_qldh_td nv_trangqldh_button_xct">Xem chi tiết</button></td>
+                            <td className='nv_qldh_td'><button className="nv_qldh_td nv_trangqldh_button_xct">Xem chi tiết</button></td>
                         </tr>
 
                         <tr className='nv_qldh_tr'>
                             <td className="nv_qldh_td nv_trangqldh_madh">DH001</td>
                             <td className="nv_qldh_td nv_trangqldh_kh">Nguyễn Văn A</td>
                             <td className="nv_qldh_td nv_trangqldh_ngaydat">10/10/2024</td>
-                            <td><div className="nv_qldh_td nv_trangqldh_trangthai" style={{ backgroundColor: 'rgba(210, 87, 87, 0.8)', color: 'aliceblue' }}>đã hủy</div></td>
+                            <td className='nv_qldh_td'><div className="nv_trangqldh_trangthai" style={{ backgroundColor: 'rgba(210, 87, 87, 0.8)', color: 'aliceblue' }}>đã hủy</div></td>
                             <td className="nv_qldh_td nv_trangqldh_tongtien">150.000đ</td>
-                            <td><button className="nv_qldh_td nv_trangqldh_button_xct">Xem chi tiết</button></td>
+                            <td className='nv_qldh_td'><button className="nv_qldh_td nv_trangqldh_button_xct">Xem chi tiết</button></td>
                         </tr>
                     </table>
                 </div>

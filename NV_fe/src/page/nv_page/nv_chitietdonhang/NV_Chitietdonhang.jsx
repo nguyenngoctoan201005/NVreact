@@ -14,7 +14,7 @@ export function NV_Chitietdonhang() {
                     <div className="nv_trangctdh_caco_nhan">Mã Đơn Hàng : DH001</div>
                     <div className="nv_trangctdh_caco_nhan">Ngày đặt : 28/9/2025</div>
                     <div className="nv_trangctdh_caco_nhan">Ghi chú : gói hàng cẩn th</div>
-                    <div>
+                    <div className='nv_trangctdh_caco_cntt'>
                         <span className="nv_trangctdh_caco_nhan">Cập nhật trạng thái : </span>
                         <select name="" id="">
                             <option value="cxn">Chờ xác nhận</option>

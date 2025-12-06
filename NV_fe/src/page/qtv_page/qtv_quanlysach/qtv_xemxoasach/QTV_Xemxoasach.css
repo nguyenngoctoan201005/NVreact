@@ -73,7 +73,7 @@
 }
 
 .qtv_qls_th1 {
-    width: 400px;
+    width: 550px;
     border-radius: 10px 0 0 10px;
 }
 
@@ -82,15 +82,16 @@
 }
 
 .qtv_qls_th3 {
-    width: 100px;
+    width: 60px;
 }
 
 .qtv_qls_th4 {
-    width: 150px;
+    width: 100px;
 }
 
 .qtv_qls_th5 {
     border-radius: 0 10px 10px 0;
+    width: 80px;
 }
 
 .qtv_qls_td5{
@@ -129,17 +130,42 @@
     background-color: #fff;
     width: 1000px;
     border-radius: 20px;
+    margin-top: 50px;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    top: 350px;
+    left: 60%;
+    transform: translate(-50%, -50%);
 }
 
 .qtv_trangqls_xem_tieude{
     font-size: 25px;
     font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
 }
+
+.qtv_trangqls_xem_tieude svg{
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    margin-right: 40px;
+    fill: #000000;
+}
+
+.qtv_trangqls_xem_tieude svg:hover{
+    fill: #6C7A89;
+    cursor: pointer;
+}
+
+
 
 .qtv_trangqls_xem_hr{
     border: none;
     border-top: 1px solid #ccc;
-    margin: 20px;
+    margin: 20px 0;
+    width: 100%;
 }
 
 
